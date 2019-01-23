@@ -12,8 +12,8 @@
   + The ability to see a "NOTIFY" message from different students (With clear representation of whom)
   + An intuitive version of "graphs of Performance" of all of the students for a specific lesson. The graph shall contain rewards over time in the lesson.
   + "Graphs of Performance" for total classes for a period of time in a specific lesson/s.
-  + Voice recognition for operations.
   + An ability to "Add product to Store" that will appear in the student's screen of the Store, with a price, name, description and maybe a picture.
+  + Voice recognition for operations.
 * Student's screen (ordered by priority):
   + Check in a class
   + See the class' details
