@@ -3,7 +3,7 @@
 * Log in/Log out to a Teacher/Student/Administrator
 * Change account details (Password, email etc.)
 * Storage of accumulated data in a database (Possibly in a modular way)
-* Teacher's screen:
+* Teacher's screen (ordered by priority):
   + The ability to see the logged in class students 
   + The ability to start a lesson for all of the students
   + The ability to change the order of the students in the GUI with basic layouts or personilized changes
@@ -14,7 +14,7 @@
   + "Graphs of Performance" for total classes for a period of time in a specific lesson/s.
   + Voice recognition for operations.
   + An ability to "Add product to Store" that will appear in the student's screen of the Store, with a price, name, description and maybe a picture.
-* Student's screen:
+* Student's screen (ordered by priority):
   + Check in a class
   + See the class' details
   + Check the time left for the lesson
@@ -25,7 +25,7 @@
   + "Graph of Performance" of the student over a period of time in a specific lesson/s.
   + An ability to "Go to Store" that will show products offered by the student's teachers in the Store, with a price, name, description and maybe a picture and an option to acquire.
 
-* Administrator's Screen:
+* Administrator's Screen (ordered by priority):
   + Sign up for teachers/students to the system.
   + Accessibility to all of the screens of the teachers/students in a specific system.
   + A 'restore a password' option for a student.
